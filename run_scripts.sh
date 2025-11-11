@@ -1,0 +1,5 @@
+bash script_ir.sh   -t 10 --data_root "[PATH_TO_DATA_DIR]"
+bash script_ir.sh   -t 20 --data_root "[PATH_TO_DATA_DIR]"
+bash script_c100.sh -t 10 --data_root "[PATH_TO_DATA_DIR]"
+bash script_idn.sh  -t 10 --data_root "[PATH_TO_DATA_DIR]"
+bash script_ia.sh   -t 20 --data_root "[PATH_TO_DATA_DIR]"
