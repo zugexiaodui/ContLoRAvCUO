@@ -1,4 +1,6 @@
 # Continual Low-Rank Adaptation via Cumulative Unified Optimization
+Accepted by IEEE TPAMI: 
+[Paper](https://drive.google.com/file/d/1xSCuOtHm26YdE3fmm9rmSRuC7KitEqUD/view?usp=sharing);  [Appendix](https://drive.google.com/file/d/1WOnS3ToFph6TtvN-LgbeMNHIIq1g-s07/view?usp=drive_link)
 
 ## Environment
 
